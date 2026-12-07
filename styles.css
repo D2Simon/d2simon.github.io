@@ -29,7 +29,6 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .avatar-photo { display: block; width: 250px; height: 250px; object-fit: cover; border-radius: 16px; margin: 0 auto 25px; box-shadow: 0 8px 18px #24304415; }
 .intro-container { text-align: center; }
 .name { margin: 0 0 9px; font-family: "Newsreader", Georgia, serif; font-size: 36px; line-height: 1.2; font-weight: 700; }
-.title { color: var(--muted); font-size: 15px; line-height: 1.8; margin-bottom: 16px; }
 .contact-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 16px; list-style: none; padding: 0; margin: 0 0 25px; font-size: 12px; }
 .contact-list li { display: flex; align-items: center; min-height: 38px; }
 .contact-list li:last-child { flex-basis: 100%; justify-content: center; order: -1; color: var(--muted); min-height: 30px; }
@@ -39,7 +38,6 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .profile-panel h2 { margin: 0 0 10px; color: var(--text); font-size: 15px; font-weight: 650; }
 .profile-panel ul { list-style: none; padding: 0; margin: 0; }
 .profile-panel li + li { margin-top: 5px; }
-.profile-panel .research-subtopics { margin-top: 8px; padding-left: 20px; list-style: disc; font-size: 13px; }
 .main-content { min-width: 0; }
 .section { margin-bottom: 38px; scroll-margin-top: 25px; }
 .section-title { margin: 0 0 19px; color: var(--text); font: 700 29px/1.25 "Newsreader", Georgia, serif; }
